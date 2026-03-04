@@ -4,7 +4,7 @@ import time
 import requests
 
 
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = ""
 
 last_processed_message = None
 time.sleep(3)
